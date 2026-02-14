@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>For My Forever ❤️</title>
+<style>
+body{
+margin:0;
+padding:0;
+font-family:Georgia,serif;
+background:linear-gradient(to bottom right,#ff758c,#ff7eb3);
+text-align:center;
+color:white;
+overflow:hidden;
+}
+.container{padding:40px 20px}
+h1{font-size:3rem}
+.message{
+font-size:1.3rem;
+max-width:700px;
+margin:20px auto;
+line-height:1.6;
+}
+.footer{
+margin-top:40px;
+font-size:1.5rem;
+}
+.heart{
+position:fixed;
+bottom:-10px;
+animation:floatUp 6s linear infinite;
+}
+@keyframes floatUp{
+0%{transform:translateY(0);opacity:1}
+100%{transform:translateY(-100vh);opacity:0}
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+<h1>To My Beloved Husband ❤️</h1>
+
+<div class="message">
+Every day with you feels like a blessing.<br><br>
+You are my strength, my happiness, and my peace.<br><br>
+No matter what happens,<br>
+I choose you — today and forever. 💕
+</div>
+
+<div class="footer">
+Forever Yours,<br>
+<strong>Janki Rathod 💖</strong>
+</div>
+</div>
+
+<script>
+function createHeart(){
+const h=document.createElement("div");
+h.className="heart";
+h.innerHTML="❤️";
+h.style.left=Math.random()*100+"vw";
+h.style.fontSize=Math.random()*20+20+"px";
+document.body.appendChild(h);
+setTimeout(()=>h.remove(),6000);
+}
+setInterval(createHeart,300);
+</script>
+
+</body>
+</html>
